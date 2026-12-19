@@ -1,10 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-dark.svg" width="100%" alt="Nazeer Ahmed, Senior Full Stack &amp; AI Systems Engineer, animated architecture diagram" />
-</picture>
-
-<br />
+<p align="center">
+  <a href="https://nazeer-portfolio.vercel.app">
+    <img
+      src="./assets/banner.webp"
+      width="960"
+      alt="Nazeer Ahmed, Senior Full-Stack &amp; AI Systems Engineer (Karachi, PK, UTC+5). Stack: TypeScript, React, Next.js, PostgreSQL, FastAPI, AWS. Experience: Avanza (2020–2021), Speridian (2021–2023), Emgage (2023–2026). Selected systems: Conferro escrow marketplace (waitlist / test mode), Phonaic Studio AI dubbing MVP, PDF Studio (ItinFlow). Available for full-time remote roles and select consulting."
+    />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://nazeer-portfolio.vercel.app"><strong>Portfolio</strong></a>
@@ -15,18 +17,6 @@
   &nbsp;&#183;&nbsp;
   <span>Open to full-time remote roles &amp; select consulting</span>
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-marquee-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-marquee-light.svg" />
-  <img src="./assets/stack-marquee-dark.svg" width="100%" alt="Scrolling core stack and systems toolkit across TypeScript, React, Next.js, Node, NestJS, Python, FastAPI, AWS, Azure, CrowdStrike, Stripe, Claude, Gemini, and Local AI" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-strip-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/systems-strip-light.svg" />
-  <img src="./assets/systems-strip-dark.svg" width="100%" alt="Animated pipelines for Conferro Milestone Escrow FSM, Phonaic Studio Hybrid AI Dubbing, and PDF Studio Paint-Level Engine" />
-</picture>
 
 ### Selected Systems
 
