@@ -3,7 +3,7 @@
     <img
       src="./assets/banner.webp"
       width="960"
-      alt="Nazeer Ahmed, Senior Full-Stack &amp; AI Systems Engineer (Karachi, PK, UTC+5). Stack: TypeScript, React, Next.js, PostgreSQL, FastAPI, AWS. Experience: Avanza (2020–2021), Speridian (2021–2023), Emgage (2023–2026). Selected systems: Conferro escrow marketplace (waitlist / test mode), Phonaic Studio AI dubbing MVP, PDF Studio (ItinFlow). Available for full-time remote roles and select consulting."
+      alt="Nazeer Ahmed, Senior Full-Stack &amp; AI Systems Engineer (Karachi, PK, UTC+5). Core stack: TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, FastAPI, Docker, AWS, Azure. AI systems: Agentic AI, RAG, MCP, multi-model LLM failover (Claude, Gemini), AI architecture, local on-device MLX, cloud GPU routing, vision OCR. Experience: Avanza (2020–2021), Speridian (2021–2023), Emgage (2023–2026). Selected systems: Conferro escrow marketplace (waitlist / test mode), Phonaic Studio AI dubbing MVP, PDF Studio (ItinFlow). Available for full-time remote roles and select consulting."
     />
   </a>
 </p>
@@ -36,9 +36,9 @@
 
 ### Core Stack
 
+- **AI Systems & Architecture:** Agentic AI, RAG, MCP (Model Context Protocol), Multi-Model LLM Failover (Claude API, Gemini API), AI Architecture, Local AI (MLX / On-Device), Cloud GPU Routing, Vision & Tesseract OCR, Neural TTS, Audio Stem Separation
 - **Backend & Data:** TypeScript, Node.js, NestJS, Express.js, Python, FastAPI, PostgreSQL 16, SQLite, MongoDB, GraphQL, REST
 - **Frontend:** React.js, Next.js 16, Vite, Tailwind CSS, Sass, Redux Toolkit, Webpack
-- **Cloud & Testing:** AWS (EC2, S3, Lambda), Azure, Cloudflare R2, Docker, GitHub Actions, Jest, React Testing Library, Cypress, pytest
-- **AI & Integrations:** Claude API, Gemini API, Local AI Models, Tesseract OCR, Stripe Connect, CrowdStrike, Jitsi, PostHog
+- **Cloud, Testing & Integrations:** AWS (EC2, S3, Lambda), Azure, Cloudflare R2, Docker, GitHub Actions, Jest, React Testing Library, Cypress, pytest, Stripe Connect, CrowdStrike, Jitsi, PostHog
 
 Public code and technical notes are pinned below.
