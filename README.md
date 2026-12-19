@@ -1,73 +1,38 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="Nazeer Ahmed — Senior Frontend Architect &amp; Full-Stack Engineer" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img src="./assets/header-dark.svg" width="100%" alt="Minimal geometric header strip with a cobalt signal pulse" />
+</picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nazeer-afridi" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:Nazeerafridi690@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://nazeer-portfolio.vercel.app/" target="blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+# Nazeer Ahmed
 
+**Senior Full Stack & AI Systems Engineer** · Karachi, PK (UTC+5) · 6+ years (2020 to 2026)
 
-### 👨‍💻 About Me
+I build production web platforms, distributed backends, compliance and payment workflows, and resilient AI pipelines. Open to full-time remote roles and select consulting or architecture engagements.
 
-* 🚀 I have specialized expertise in designing high-performance, responsive user interfaces using React.js, Next.js, and Tailwind CSS.
-* ⚙️ I focus on bridging the gap between complex backend architectures (Node.js, AWS) and seamless frontend experiences.
-* 🤖 Beyond standard full-stack development, I am deeply involved in AI. I build custom AI projects from scratch using Python and actively work with open-source local LLMs, RAG, and AI agents.
-* 🌍 I am currently seeking new opportunities in a highly collaborative environment that fosters learning and growth.
-* 📫 Reach out to me at: **Nazeerafridi690@gmail.com**
+[Portfolio](https://nazeer-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nazeer-afridi) · [nazeerafridi690@gmail.com](mailto:nazeerafridi690@gmail.com)
 
-<br/>
+### Selected Systems
 
-### 🛠️ Languages and Tools
-<img align="right" alt="Coding GIF" width="400" src="https://img.freepik.com/free-photo/person-playing-3d-video-games-device_23-2151005751.jpg">
+| Project | Architecture & Outcome | Status / Stack |
+| --- | --- | --- |
+| **[Conferro](https://conferro.app)** | Verified consulting marketplace with a Stripe Connect escrow state machine, milestone payouts, automated 72h dispute window, real-time chat, Jitsi video rooms, and signed Cloudflare R2 document storage. | Next.js 16 · NestJS · PostgreSQL 16 · Stripe Connect · R2 |
+| **[Phonaic Studio](https://phonaic.netlify.app)** *(Overview)* | Cross-platform desktop AI video dubbing app using a thin TTS provider interface to route short-form jobs on-device (privacy, near-$0 COGS) and long-form jobs to cloud GPUs; stem separation, multi-speaker casting, prosody preservation, and synced MP4 export. | Working MVP (private repo, iterating on non-English TTS) · macOS/Windows |
+| **PDF Studio (ItinFlow)** | Dockerized paint-level PDF engine that swaps itinerary photos in place while preserving text layers, links, and bookmarks. Uses Tesseract OCR and a Claude/Gemini failover pipeline to export schema.org Axus JSON. | pytest verified · FastAPI · React · Vite · Docker · OCR |
 
-**Frontend Core:**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40" title="React.js / React Native"/>
-  <img src="https://cdn.simpleicons.org/nextdotjs/white" alt="nextjs" width="40" height="40" title="Next.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40" title="TypeScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" title="JavaScript (ES6+)"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" title="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" title="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40" title="Sass"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40" title="Tailwind CSS"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40" title="Redux Toolkit"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="webpack" width="40" height="40" title="Webpack"/>
-</p>
+### Experience
 
-**Backend, Cloud & Databases:**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40" title="Node.js"/>
-  <img src="https://cdn.simpleicons.org/express/white" alt="express" width="40" height="40" title="Express.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="nestjs" width="40" height="40" title="NestJS"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain-wordmark.svg" alt="graphql" width="40" height="40" title="GraphQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40" title="AWS (EC2, S3, Lambda)"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40" title="PostgreSQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40" title="MongoDB"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain-wordmark.svg" alt="firebase" width="40" height="40" title="Firebase"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" title="Python / AI Integration"/>
-</p>
+| Role | Period | Key Outcomes |
+| --- | --- | --- |
+| **Software Engineer, Emgage** *(Remote)* | Feb 2023 to Feb 2026 | Built continuous compliance and security connectors for AWS, Azure, and CrowdStrike. Architected the enterprise React/TypeScript diagramming tool and shared widget system. Delivered 3/3 major releases on schedule and cut post-deployment bugs by 30% with Jest and React Testing Library. |
+| **Software Engineer, Speridian Technologies** | Dec 2021 to Feb 2023 | Cut a core React app's bundle size by 20% and lifted runtime performance by 10% via Webpack code splitting. Shipped The Beachbody client subscription portal and mentored two junior engineers (+20% team velocity). |
+| **Full Stack Developer, Avanza Innovations** | Jun 2020 to Dec 2021 | Built Node.js and PostgreSQL REST APIs for Emirates NBD and Etisalat, and deployed AWS EC2, S3, and Lambda microservices against enterprise SLA targets. |
 
-**Testing & CI/CD:**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg" alt="jest" width="40" height="40" title="Jest"/>
-  <img src="https://cdn.simpleicons.org/testinglibrary/E33332" alt="react testing library" width="40" height="40" title="React Testing Library"/>
-  <img src="https://cdn.simpleicons.org/cypress/white" alt="cypress" width="40" height="40" title="Cypress"/>
-  <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="github actions" width="40" height="40" title="GitHub Actions"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40" title="Docker"/>
-</p>
+### Core Stack
 
-<br/>
+- **Backend & Data:** TypeScript, Node.js, NestJS, Express.js, Python, FastAPI, PostgreSQL 16, SQLite, MongoDB, GraphQL, REST
+- **Frontend:** React.js, Next.js 16, Vite, Tailwind CSS, Sass, Redux Toolkit, Webpack
+- **Cloud & Testing:** AWS (EC2, S3, Lambda), Azure, Cloudflare R2, Docker, GitHub Actions, Jest, React Testing Library, Cypress, pytest
+- **AI & Integrations:** Claude API, Gemini API, Local AI Models, Tesseract OCR, Stripe Connect, CrowdStrike, Jitsi, PostHog
 
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nazeerahmad1996&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+Public code and technical notes are pinned below.

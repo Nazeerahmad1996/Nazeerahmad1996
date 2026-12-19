@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="900" height="96">
+  <defs>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#243cff" stop-opacity="0"/>
+      <stop offset="68%" stop-color="#243cff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#243cff" stop-opacity="1"/>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="72%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#243cff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#243cff" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="gridDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#cbd5e1" opacity="0.7"/>
+    </pattern>
+
+    <clipPath id="frameClip">
+      <rect x="0.5" y="0.5" width="899" height="95" rx="10"/>
+    </clipPath>
+
+    <style>
+      @keyframes signalTravel {
+        0% { transform: translateX(-220px); opacity: 0; }
+        12% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      .signal-beam {
+        animation: signalTravel 6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .signal-beam {
+          animation: none;
+          transform: translateX(260px);
+          opacity: 0.7;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect x="0" y="0" width="900" height="96" fill="#f0f1fa"/>
+    <rect x="0" y="0" width="900" height="96" fill="url(#gridDots)"/>
+    <rect x="0" y="0" width="900" height="96" fill="url(#ambientGlow)"/>
+
+    <!-- Minimal architectural hairlines -->
+    <line x1="0" y1="48" x2="900" y2="48" stroke="#d8dceb" stroke-width="1"/>
+    <line x1="224" y1="0" x2="224" y2="96" stroke="#e2e5f0" stroke-width="1"/>
+    <line x1="450" y1="0" x2="450" y2="96" stroke="#e2e5f0" stroke-width="1"/>
+    <line x1="676" y1="0" x2="676" y2="96" stroke="#e2e5f0" stroke-width="1"/>
+
+    <!-- Static intersection ticks -->
+    <circle cx="224" cy="48" r="2.2" fill="#243cff" opacity="0.55"/>
+    <circle cx="450" cy="48" r="2.2" fill="#243cff" opacity="0.55"/>
+    <circle cx="676" cy="48" r="2.2" fill="#243cff" opacity="0.75"/>
+
+    <!-- Minimal geometric emblem on the left -->
+    <g transform="translate(36, 30)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#ffffff" stroke="#243cff" stroke-width="1.2"/>
+      <path d="M11 25V11l14 14V11" fill="none" stroke="#05060b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Single calm signal sweep along center hairline -->
+    <g class="signal-beam">
+      <rect x="0" y="47" width="190" height="2" rx="1" fill="url(#railGrad)"/>
+      <circle cx="190" cy="48" r="3" fill="#243cff"/>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="95" rx="10" fill="none" stroke="#d5d9e8" stroke-width="1"/>
+</svg>
