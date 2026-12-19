@@ -1,5 +1,6 @@
-<h1 align="center">Hi 👋, I'm Nazeer Ahmed</h1>
-<h3 align="center">Senior Frontend Architect & Full Stack Engineer</h3>
+<p align="center">
+  <img src="./assets/hero.svg" alt="Nazeer Ahmed — Senior Frontend Architect &amp; Full-Stack Engineer" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nazeer-afridi" target="blank">
