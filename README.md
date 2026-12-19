@@ -1,16 +1,32 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img src="./assets/header-dark.svg" width="100%" alt="Minimal geometric header strip with a cobalt signal pulse" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Nazeer Ahmed, Senior Full Stack &amp; AI Systems Engineer, animated architecture diagram" />
 </picture>
 
-# Nazeer Ahmed
+<br />
 
-**Senior Full Stack & AI Systems Engineer** · Karachi, PK (UTC+5) · 6+ years (2020 to 2026)
+<p align="center">
+  <a href="https://nazeer-portfolio.vercel.app"><strong>Portfolio</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="https://www.linkedin.com/in/nazeer-afridi"><strong>LinkedIn</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="mailto:nazeerafridi690@gmail.com"><strong>nazeerafridi690@gmail.com</strong></a>
+  &nbsp;&#183;&nbsp;
+  <span>Open to full-time remote roles &amp; select consulting</span>
+</p>
 
-I build production web platforms, distributed backends, compliance and payment workflows, and resilient AI pipelines. Open to full-time remote roles and select consulting or architecture engagements.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-marquee-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-marquee-light.svg" />
+  <img src="./assets/stack-marquee-dark.svg" width="100%" alt="Scrolling core stack and systems toolkit across TypeScript, React, Next.js, Node, NestJS, Python, FastAPI, AWS, Azure, CrowdStrike, Stripe, Claude, Gemini, and Local AI" />
+</picture>
 
-[Portfolio](https://nazeer-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nazeer-afridi) · [nazeerafridi690@gmail.com](mailto:nazeerafridi690@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-strip-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/systems-strip-light.svg" />
+  <img src="./assets/systems-strip-dark.svg" width="100%" alt="Animated pipelines for Conferro Milestone Escrow FSM, Phonaic Studio Hybrid AI Dubbing, and PDF Studio Paint-Level Engine" />
+</picture>
 
 ### Selected Systems
 
